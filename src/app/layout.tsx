@@ -1,12 +1,12 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono, Inter } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
-import { IS_PROD, SITE_URL } from '../lib/constants';
 import UmamiProvider from 'next-umami';
-import Header from '../components/shared/header';
 import Footer from '../components/shared/footer';
+import Header from '../components/shared/header';
 import { ThemeProvider } from '../components/ThemeProvider';
+import { IS_PROD, SITE_URL } from '../lib/constants';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -26,7 +26,6 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   //adding the head props from below to here ( the next will take care from here )
-  viewport: 'width=device-width, initial-scale=1',
   icons: {
     icon: '/favicon.ico'
   },
@@ -66,6 +65,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL)
 };
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1
+};
+
 export default function RootLayout({
   children
 }: Readonly<{
@@ -87,7 +91,7 @@ export default function RootLayout({
           <Footer />
         </ThemeProvider>
       </body>
-      {IS_PROD && <UmamiProvider websiteId={webId} />}
+      {IS_PROD && webId && <UmamiProvider websiteId={webId} />}
     </html>
   );
 }

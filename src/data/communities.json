@@ -1,7 +1,7 @@
 [
   {
     "name": "FOSS United Chennai",
-    "logo": "https://i.ibb.co/F45XJbvR/FOSS-United-Chennai.png",
+    "logo": "https://podu.pics/dIKyV514iO",
     "description": "FOSS United Chennai is a vibrant community dedicated to promoting Free and Open Source Software (FOSS) in the Chennai region. We organize regular meetups, workshops, and hackathons to bring together FOSS enthusiasts, developers, and advocates.",
     "location": "Chennai",
     "twitter": "https://twitter.com/fosschennai",
@@ -21,7 +21,8 @@
     "website": "https://fossunited.org/c/coimbatore",
     "linkedin": "https://www.linkedin.com/company/fossunitedcbe/about/",
     "mastodon": "https://mas.to/@fossunitedcbe",
-    "telegram": "https://t.me/fossunitedcoimbatore"
+    "telegram": "https://t.me/fossunitedcoimbatore",
+    "instagram": "https://www.instagram.com/fossunitedcoimbatore/"
   },
   {
     "name": "Chennai React",
@@ -158,14 +159,15 @@
   },
   {
     "name": "Digital Dreamers Den (D3)",
-    "logo": "https://i.ibb.co/BKQb8hLG/D3-Community-Official-logo.png",
-    "description": "Digital Dreamers Den (D3) is a vibrant tech community that brings together AI Full-Stack Developers to build the future. We host events, workshops, and networking opportunities that connect talented engineers with cutting-edge technology and industry leaders.",
+    "logo": "https://podu.pics/3bjvlRL2v1",
+    "description": "A vibrant tech community bringing AI and Full-Stack Engineers together to build the future. We host events, workshops, and networking opportunities that connect talented engineers with cutting-edge technology and industry leaders.",
     "location": "Chennai",
-    "twitter": "https://x.com/NammaD3Official",
-    "website": "https://d3community.in",
-    "instagram": "https://www.instagram.com/d3communityofficial/",
-    "linkedin": "https://www.linkedin.com/company/d3-community",
-    "youtube": "https://www.youtube.com/@d3CommunityOfficial"
+    "twitter": "https://digitaldreamersden.in/x",
+    "website": "https://digitaldreamersden.in/",
+    "instagram": "https://digitaldreamersden.in/instagram",
+    "linkedin": "https://digitaldreamersden.in/linkedin",
+    "youtube": "https://digitaldreamersden.in/youtube",
+    "github": "https://digitaldreamersden.in/github"
   },
   {
     "name": "MongoDB User Group Chennai",
@@ -246,7 +248,7 @@
   },
   {
     "name": "Elastic Chennai User Group",
-    "logo": "https://i.ibb.co/sJbZLsV5/elastic-chennai.jpg",
+    "logo": "https://i.ibb.co/XkLjmzG5/Chennai-Badge-Template.png",
     "description": "This group is for anyone interested in open source search, logging, analytics & data visualization. We primarily focus on these open source projects — Elasticsearch, Kibana, Logstash, and Beats — but we welcome talks on any aspect of data exploration.",
     "location": "Chennai",
     "website": "https://www.meetup.com/chennai-elastic-fantastics/",
@@ -340,7 +342,6 @@
     "location": "Coimbatore",
     "website": "https://www.meetup.com/platform-engineering-coimbatore/"
   },
-
   {
     "name": "JS Mavens",
     "logo": "https://i.ibb.co/W40Zh5w7/js-mavens.jpg",
@@ -440,5 +441,49 @@
     "description": "ILUGC was started on 1997 and it is an one of the oldest Linux Users Group in India. We are a heterogeneous group of computer users from the South Indian city of Chennai (a.k.a Madras), united in our use of Free/Libre/Open Source Software and support of Software Freedom in general and GNU/Linux in particular",
     "location": "Chennai",
     "website": "https://ilugc.in/"
+  },
+  {
+    "name": "OpenSearch User Group Chennai",
+    "logo": "https://res.cloudinary.com/dfhtr1rwo/image/upload/v1762066985/opensearch_logo_hg3k8s.png",
+    "description": "OpenSearch User Group Chennai is a community for everyone passionate about search, observability, security analytics, and AI. Join us to connect, learn, and grow with Chennai's open-source search community.",
+    "location": "Chennai",
+    "website": "https://www.meetup.com/opensearch-project-chennai/",
+    "github": "https://github.com/opensearch-project",
+    "linkedin": "https://www.linkedin.com/company/opensearch-project/",
+    "twitter:": "https://x.com/OpenSearchProj",
+    "slack": "https://opensearch.org/slack/",
+    "youtube": "https://www.youtube.com/@OpenSearchProject"
+  },
+  {
+    "name": "Codesapiens",
+    "logo": "https://i.ibb.co/bgwW96Mh/logo.png",
+    "description": "Our vision is to bring our students to collaborate, share, grow and in the process have lots of fun together. We envision a platform managed and grown by students themselves, where they can build their career based on their interests and skills. We strive to Help, Empower, and ensure everything is Fun.",
+    "location": "Chennai",
+    "website": "https://codesapiens.in/",
+    "github": "https://github.com/Codesapiens-in",
+    "linkedin": "https://www.linkedin.com/company/codesapiens-community",
+    "twitter:": "https://x.com/codesapiens_in",
+    "discord": "https://discord.gg/pzqEPvzn",
+    "youtube": "https://www.youtube.com/@codesapiens-in",
+    "instagram": "https://www.instagram.com/codesapiens.in/"
+  },
+  {
+    "name": "SheBuilds Chennai",
+    "logo": "https://podu.pics/sAUVjEN0EA",
+    "description": "SheBuilds empowers women by creating a space to start, explore opportunities in tech, and grow into the next generation of technologists, entrepreneurs, and leaders.",
+    "location": "Chennai",
+    "website": "https://shebuilds-chennai.tech/",
+    "linkedin": "https://www.linkedin.com/company/shebuildshack/",
+    "instagram": "https://www.instagram.com/shebuilds_chennai?igsh=MXVndDBsdGwyYjZwNA=="
+  },
+  {
+    "name": "NextGenCyberWomen",
+    "logo": "https://podu.pics/kEIGX0kJFE",
+    "description": "Our mission is to empower and advance the next generation of women in cybersecurity by providing mentorship, training, and opportunities for growth, fostering a diverse and inclusive community dedicated to shaping the future of cybersecurity.",
+    "location": "Chennai",
+    "website": "https://ngcyberwomen.com/",
+    "linkedin": "https://www.linkedin.com/company/nexgencyberwomen/",
+    "instagram": "https://www.instagram.com/ngcyberwomen",
+    "youtube": "https://www.youtube.com/channel/UCWtcTQjt6hboL98Ew5xs_fg"
   }
 ]

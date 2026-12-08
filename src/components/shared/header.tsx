@@ -82,6 +82,7 @@ export default function Header() {
                 : 'bg-white text-black shadow hover:text-gray-700 dark:bg-white/10 dark:text-white dark:hover:bg-white/20'
             }`}
             target='_blank'
+            aria-label='Subscribe to RSS feed (opens in a new tab)'
           >
             <RssSimple size={20} />
           </Link>

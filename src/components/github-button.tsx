@@ -8,21 +8,20 @@ const GitHubButton = ({ isScrolled }: { isScrolled?: boolean }) => {
   const repoUrl = `https://github.com/fossuchennai/communities`;
 
   useEffect(() => {
+    const fetchStars = async () => {
+      try {
+        const response = await fetch(`https://api.github.com/repos/fossuchennai/communities`);
+        if (!response.ok) {
+          throw new Error('Failed to fetch repository data');
+        }
+        const data = await response.json();
+        setStarCount(data.stargazers_count);
+      } catch (error) {
+        console.error('Error fetching star count:', error);
+      }
+    };
     fetchStars();
   }, []);
-
-  const fetchStars = async () => {
-    try {
-      const response = await fetch(`https://api.github.com/repos/fossuchennai/communities`);
-      if (!response.ok) {
-        throw new Error('Failed to fetch repository data');
-      }
-      const data = await response.json();
-      setStarCount(data.stargazers_count);
-    } catch (error) {
-      console.error('Error fetching star count:', error);
-    }
-  };
 
   return (
     <a

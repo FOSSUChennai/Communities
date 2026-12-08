@@ -1,6 +1,7 @@
 'use client';
 
 import React, { createContext, useContext, useEffect, useState } from 'react';
+import { useMounted } from '@/lib/use-mounted';
 
 type Theme = 'light' | 'dark';
 
@@ -13,51 +14,27 @@ interface ThemeContextType {
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window !== 'undefined') {
-      try {
-        return document.documentElement.classList.contains('dark') ? 'dark' : 'light';
-      } catch (e) {
-        console.error('Error reading theme class from HTML root:', e);
-      }
-    }
-    return 'light';
-  });
-  const [mounted, setMounted] = useState(false);
+  // public/theme-init.js has already applied the saved or system theme to <html> before hydration.
+  const [theme, setTheme] = useState<Theme>(() =>
+    typeof document !== 'undefined' && document.documentElement.classList.contains('dark')
+      ? 'dark'
+      : 'light'
+  );
+  const mounted = useMounted();
 
   useEffect(() => {
-    try {
-      // Read theme from localStorage, fallback to system preference
-      const stored = localStorage.getItem('theme') as Theme | null;
-      if (stored === 'dark' || stored === 'light') {
-        setTheme(stored);
-      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        setTheme('dark');
-      }
-    } catch (e) {
-      console.error('Error accessing localStorage on mount:', e);
-    } finally {
-      setMounted(true);
-    }
-  }, []);
-
-  useEffect(() => {
-    if (!mounted) return;
-    try {
-      const root = document.documentElement;
-      if (theme === 'dark') {
-        root.classList.add('dark');
-      } else {
-        root.classList.remove('dark');
-      }
-      localStorage.setItem('theme', theme);
-    } catch (e) {
-      console.error('Error writing theme to localStorage:', e);
-    }
-  }, [theme, mounted]);
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+  }, [theme]);
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    // Only persist an explicit choice, so visitors who never toggle keep following their OS setting.
+    try {
+      localStorage.setItem('theme', next);
+    } catch {
+      // Storage can be blocked (private mode); the toggle still works for this visit.
+    }
   };
 
   return (

@@ -1,5 +1,17 @@
 [
   {
+    "eventName": "ILUGC Monthly Meet - December 12",
+    "eventDescription": "ILUGC Monthly Meet - December 12",
+    "eventDate": "2026-12-12",
+    "eventTime": "03:00 PM",
+    "eventEndTime": "06:00 PM",
+    "eventVenue": "Classroom No.3, Aerospace Engineering, IITM · Chennai",
+    "eventLink": "https://register.ilugc.in",
+    "location": "Chennai",
+    "communityName": "India Linux User's Group Chennai",
+    "communityLogo": "https://podu.pics/fhXzZRB-vP"
+  },
+  {
     "eventName": "November FOSS Meetup",
     "eventDescription": "FOSS United Chennai Monthly Meetup - Novemeber 2025",
     "eventDate": "2026-11-28",

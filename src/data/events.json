@@ -1,5 +1,17 @@
 [
  {
+    "eventName": "FOSS United Chennai - December Meet",
+    "eventDescription": "FOSS United Chennai - December Meet",
+    "eventDate": "2026-12-19",
+    "eventTime": "02:00 PM",
+    "eventEndTime": "05:00 PM",
+    "eventVenue": "The Unbored Cafe, 18/18, Mahbubani Towers, 3rd Floor, Dr B.N. Reddy Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+    "eventLink": "https://fossunited.org/c/chennai/dec-26",
+    "location": "T Nagar, Chennai",
+    "communityName": "FOSS United Chennai",
+    "communityLogo": "https://podu.pics/4ckZ2LoJYq"
+  },
+  {
     "eventName": "Reverse.Rebuilt.101",
     "eventDescription": "Reverse.Rebuilt.101 is a two-round challenge by SheBuilds Chennai where participants explore, analyse, and recreate real-world digital products through coding, technical writing, and creative content.The challenge culminates in an offline website recreation competition, encouraging innovation, problem-solving, and hands-on development with a unique twist.",
     "eventDate": "2026-12-19",
@@ -1367,5 +1379,18 @@
   "location": "Chennai",
   "communityName": "Digital Dreamers Den (D3)",
   "communityLogo": "https://podu.pics/K3Hbv3raG1"
- }
+ },
+ {
+  "eventName": "ZARITHM – Women Students' Community Event",
+  "eventDescription": "A networking and community event for women students featuring inspiring conversations, meaningful connections, and growth opportunities.",
+  "eventDate": "2026-12-20",
+  "eventTime": "10:00",
+  "eventEndDate": "2026-12-20",
+  "eventEndTime": "13:00",
+  "eventVenue": "Raptee Q Hall, Mugalivakkam, Chennai, Tamil Nadu, India",
+  "eventLink": "https://luma.com/y2oceij3",
+  "location": "Chennai",
+  "communityName": "ZARITHM",
+  "communityLogo": "https://podu.pics/88com8z8w-"
+}
 ]

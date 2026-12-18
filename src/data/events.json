@@ -1,4 +1,16 @@
 [
+ {
+    "eventName": "FOSS United Chennai - December Meet",
+    "eventDescription": "FOSS United Chennai - December Meet",
+    "eventDate": "2026-12-19",
+    "eventTime": "02:00 PM",
+    "eventEndTime": "05:00 PM",
+    "eventVenue": "The Unbored Cafe, 18/18, Mahbubani Towers, 3rd Floor, Dr B.N. Reddy Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+    "eventLink": "https://fossunited.org/c/chennai/dec-26",
+    "location": "T Nagar, Chennai",
+    "communityName": "FOSS United Chennai",
+    "communityLogo": "https://podu.pics/4ckZ2LoJYq"
+  },
   {
     "eventName": "Reverse.Rebuilt.101",
     "eventDescription": "Reverse.Rebuilt.101 is a two-round challenge by SheBuilds Chennai where participants explore, analyse, and recreate real-world digital products through coding, technical writing, and creative content.The challenge culminates in an offline website recreation competition, encouraging innovation, problem-solving, and hands-on development with a unique twist.",
@@ -12,12 +24,12 @@
     "communityLogo": "https://podu.pics/nn-IyxWRb8"
   },
   {
-    "eventName": "December ChennaiPy Meetup - December 12",
-    "eventDescription": "December ChennaiPy Meetup - December 12",
+    "eventName": "December ChennaiPy Meetup - December 26",
+    "eventDescription": "December ChennaiPy Meetup - December 26",
     "eventDate": "2026-12-26",
     "eventTime": "03:00 PM",
     "eventEndTime": "06:00 PM",
-    "eventVenue": "TBD",
+    "eventVenue": "Institute of Mathematical Sciences, Taramani",
     "eventLink": "https://www.meetup.com/chennaipy/events/317732650/",
     "location": "Chennai",
     "communityName": "ChennaiPy",
@@ -1364,7 +1376,7 @@
     "eventEndTime": "18:00",
     "eventVenue": "Chennai, Tamil Nadu",
     "eventLink": "https://digitaldreamersden.in/vattam-1",
-    "location": "Chennai",
+    "location": "Chennai [TBD]",
     "communityName": "Digital Dreamers Den (D3)",
     "communityLogo": "https://podu.pics/K3Hbv3raG1"
   }

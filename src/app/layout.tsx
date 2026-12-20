@@ -5,7 +5,6 @@ import './globals.css';
 import UmamiProvider from 'next-umami';
 import Footer from '../components/shared/footer';
 import Header from '../components/shared/header';
-import { ThemeProvider } from '../components/ThemeProvider';
 import { IS_PROD, SITE_URL } from '../lib/constants';
 
 const geistSans = Geist({
@@ -85,11 +84,9 @@ export default function RootLayout({
       >
         {/* FOUC prevention: loads before React hydration to set dark class immediately */}
         <Script src='/theme-init.js' strategy='beforeInteractive' />
-        <ThemeProvider>
-          <Header />
-          {children}
-          <Footer />
-        </ThemeProvider>
+        <Header />
+        {children}
+        <Footer />
       </body>
       {IS_PROD && webId && <UmamiProvider websiteId={webId} />}
     </html>

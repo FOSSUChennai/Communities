@@ -88,6 +88,9 @@ export default function Header() {
           </Link>
         </div>
       </nav>
+      {/* Notification popups render here: next to the controls in tab order, but outside the
+          nav, whose backdrop-filter would trap fixed positioning. */}
+      <div id='header-popups' />
     </header>
   );
 }

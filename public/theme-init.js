@@ -1,8 +1,15 @@
+// Runs before first paint. Follows the OS setting until the visitor picks a theme.
 (function () {
-  try {
-    var theme = localStorage.getItem('theme');
-    if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-      document.documentElement.classList.add('dark');
+  var media = window.matchMedia('(prefers-color-scheme: dark)');
+  function apply() {
+    var saved = null;
+    try {
+      saved = localStorage.getItem('theme');
+    } catch {
+      // Storage is blocked: fall back to the OS setting.
     }
-  } catch {}
+    document.documentElement.classList.toggle('dark', saved ? saved === 'dark' : media.matches);
+  }
+  apply();
+  media.addEventListener('change', apply);
 })();

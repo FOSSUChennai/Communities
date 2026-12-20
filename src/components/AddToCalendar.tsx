@@ -55,7 +55,7 @@ const AddToCalendar: React.FC<AddToCalendarProps> = ({
       rel='noopener noreferrer'
       aria-label='Add event to Google Calendar'
     >
-      <Image src={Add2Calendar} alt='CalendarIcon' style={{ width: '20px', height: '20px' }} />
+      <Image src={Add2Calendar} alt='' className='h-5 w-5 dark:invert' />
     </a>
   );
 };

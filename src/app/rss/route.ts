@@ -5,7 +5,8 @@ import { Event } from '@/types/event';
 
 export async function GET() {
   const baseUrl = 'https://tamilnadu.tech';
-  const currentDate = new Date();
+  // Events are dated in IST; en-CA formats as YYYY-MM-DD, matching the data
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
   const events = eventsData as Event[];
 
   const jsonFeed = {
@@ -15,7 +16,7 @@ export async function GET() {
     feed_url: `${baseUrl}/rss`,
     description: 'Upcoming tech events in Tamil Nadu',
     items: events
-      .filter((event) => new Date(event.eventEndDate ?? event.eventDate) >= currentDate)
+      .filter((event) => (event.eventEndDate ?? event.eventDate) >= today)
       .sort((a, b) => new Date(a.eventDate).getTime() - new Date(b.eventDate).getTime())
       .map((event) => ({
         id: event.eventLink,

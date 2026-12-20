@@ -189,6 +189,9 @@ const PushSubscribe: React.FC<PushSubscribeProps> = ({ className = '', isScrolle
     return null;
   }
 
+  // Rendered by the header, see shared/header.tsx
+  const popups = document.getElementById('header-popups');
+
   return (
     <>
       {/* Notification Button */}
@@ -214,9 +217,7 @@ const PushSubscribe: React.FC<PushSubscribeProps> = ({ className = '', isScrolle
         </span>
       </button>
 
-      {/* Render popups via React Portal to document.body to prevent layout/transform stacking issues */}
-      {isMounted &&
-        typeof window !== 'undefined' &&
+      {popups &&
         createPortal(
           <>
             {/* Notification Prompt */}
@@ -274,7 +275,7 @@ const PushSubscribe: React.FC<PushSubscribeProps> = ({ className = '', isScrolle
             {error && (
               <div
                 role='alert'
-                className='fixed bottom-4 right-4 z-50 max-w-sm rounded-lg border border-red-200 bg-red-50 p-4 dark:border-red-800 dark:bg-red-900/20'
+                className='fixed bottom-4 right-4 z-50 max-w-sm rounded-lg border border-red-200 bg-red-50 p-4 dark:border-red-800 dark:bg-[#2a1515]'
               >
                 <div className='flex items-start space-x-2'>
                   <div className='mt-0.5 h-5 w-5 text-red-400'>⚠️</div>
@@ -293,7 +294,7 @@ const PushSubscribe: React.FC<PushSubscribeProps> = ({ className = '', isScrolle
               </div>
             )}
           </>,
-          document.body
+          popups
         )}
     </>
   );

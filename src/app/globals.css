@@ -2,9 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Smooth theme transitions */
-html {
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
+/* Native controls (select menus, scrollbars) follow the theme */
+.dark {
+  color-scheme: dark;
 }

@@ -69,18 +69,28 @@ const CommunityCard = ({
     setMousePosition(null);
   };
 
-  const socialLinks = {
-    linkedin: { Icon: LinkedinLogo, color: 'text-blue-700', title: 'LinkedIn', link: linkedin },
-    github: { Icon: GithubLogo, color: 'text-black', title: 'GitHub', link: github },
-    discord: { Icon: DiscordLogo, color: 'text-indigo-500', title: 'Discord', link: discord },
-    twitter: { Icon: XLogo, color: 'text-black', title: 'Twitter', link: twitter },
-    instagram: { Icon: InstagramLogo, color: 'text-pink-500', title: 'Instagram', link: instagram },
-    bluesky: { Icon: Butterfly, color: 'text-blue-400', title: 'Bluesky', link: bluesky },
-    mastodon: { Icon: MastodonLogo, color: 'text-purple-600', title: 'Mastodon', link: mastodon },
-    telegram: { Icon: TelegramLogo, color: 'text-blue-400', title: 'Telegram', link: telegram },
-    youtube: { Icon: YoutubeLogo, color: 'text-red-600', title: 'Youtube', link: youtube },
-    reddit: { Icon: RedditLogo, color: 'text-red-600', title: 'Reddit', link: reddit }
-  };
+  const socialLinks = [
+    { Icon: LinkedinLogo, color: 'hover:text-blue-700', title: 'LinkedIn', link: linkedin },
+    {
+      Icon: GithubLogo,
+      color: 'hover:text-black dark:hover:text-white',
+      title: 'GitHub',
+      link: github
+    },
+    { Icon: DiscordLogo, color: 'hover:text-indigo-500', title: 'Discord', link: discord },
+    {
+      Icon: XLogo,
+      color: 'hover:text-black dark:hover:text-white',
+      title: 'Twitter',
+      link: twitter
+    },
+    { Icon: InstagramLogo, color: 'hover:text-pink-500', title: 'Instagram', link: instagram },
+    { Icon: Butterfly, color: 'hover:text-blue-400', title: 'Bluesky', link: bluesky },
+    { Icon: MastodonLogo, color: 'hover:text-purple-600', title: 'Mastodon', link: mastodon },
+    { Icon: TelegramLogo, color: 'hover:text-blue-400', title: 'Telegram', link: telegram },
+    { Icon: YoutubeLogo, color: 'hover:text-red-600', title: 'Youtube', link: youtube },
+    { Icon: RedditLogo, color: 'hover:text-red-600', title: 'Reddit', link: reddit }
+  ].flatMap(({ link, ...rest }) => (link ? [{ ...rest, link }] : []));
 
   return (
     <article
@@ -145,44 +155,13 @@ const CommunityCard = ({
             {description}
           </p>
 
-          {/* This creates a line only if social links exist*/}
-          {(twitter ||
-            linkedin ||
-            github ||
-            discord ||
-            instagram ||
-            bluesky ||
-            mastodon ||
-            telegram ||
-            youtube) && (
-            <div className='mt-4 flex-shrink-0 border-t border-gray-100 dark:border-[#2a2a2a]' />
+          {socialLinks.length > 0 && (
+            <div className='mt-4 flex flex-shrink-0 gap-3 border-t border-gray-100 pt-4 dark:border-[#2a2a2a]'>
+              {socialLinks.map(({ Icon, color, title, link }) => (
+                <HoverIcon key={title} Icon={Icon} link={link} title={title} hoverColor={color} />
+              ))}
+            </div>
           )}
-
-          <div className='mt-4 flex flex-shrink-0 gap-3 opacity-100 transition-opacity'>
-            {Object.entries(socialLinks).map(([key, { Icon, color, title, link }]) => {
-              const socialProps = {
-                linkedin,
-                github,
-                discord,
-                twitter,
-                instagram,
-                bluesky,
-                mastodon,
-                telegram,
-                youtube,
-                reddit
-              } as Record<string, string | undefined>;
-              return socialProps[key] ? (
-                <HoverIcon
-                  key={key}
-                  Icon={Icon}
-                  link={link ?? ''}
-                  title={title}
-                  hoverColor={color}
-                />
-              ) : null;
-            })}
-          </div>
         </div>
       </div>
     </article>
@@ -210,7 +189,7 @@ const Community = () => {
             <input
               type='text'
               placeholder='Search communities by name or location...'
-              className='w-full rounded-lg border border-gray-200 py-2 pl-10 pr-4 focus:border-green-500 focus:outline-none dark:border-[#2a2a2a] dark:bg-[#0f0f0f] dark:text-white dark:placeholder-gray-500'
+              className='w-full rounded-lg border border-gray-200 py-2 pl-10 pr-4 focus:border-green-500 focus:outline-none dark:border-[#2a2a2a] dark:bg-[#0f0f0f] dark:text-white dark:placeholder-gray-500 dark:focus:border-green-500'
               aria-label='Search communities'
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}

@@ -10,22 +10,12 @@ interface HoverIconProps {
 const HoverIcon: FC<HoverIconProps> = ({ Icon, link, title, hoverColor }) => {
   const [hovered, setHovered] = useState(false);
 
-  const getHoverClass = () => {
-    if (hoverColor.startsWith('hover:')) {
-      return hoverColor;
-    }
-    if (hoverColor.startsWith('text-')) {
-      return hoverColor.replace('text-', 'hover:text-');
-    }
-    return `hover:text-${hoverColor}`;
-  };
-
   return (
     <a
       href={link}
       target='_blank'
       rel='noopener noreferrer'
-      className={`text-gray-600 transition-colors dark:text-gray-400 ${getHoverClass()}`}
+      className={`text-gray-600 transition-colors dark:text-gray-400 ${hoverColor}`}
       title={title}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}

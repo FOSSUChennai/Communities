@@ -1,11 +1,35 @@
 [
+ {
+    "eventName": "FOSS United Chennai - December Meet",
+    "eventDescription": "FOSS United Chennai - December Meet",
+    "eventDate": "2026-12-19",
+    "eventTime": "02:00 PM",
+    "eventEndTime": "05:00 PM",
+    "eventVenue": "The Unbored Cafe, 18/18, Mahbubani Towers, 3rd Floor, Dr B.N. Reddy Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+    "eventLink": "https://fossunited.org/c/chennai/dec-26",
+    "location": "T Nagar, Chennai",
+    "communityName": "FOSS United Chennai",
+    "communityLogo": "https://podu.pics/4ckZ2LoJYq"
+  },
   {
-    "eventName": "December ChennaiPy Meetup - December 12",
-    "eventDescription": "December ChennaiPy Meetup - December 12",
+    "eventName": "Reverse.Rebuilt.101",
+    "eventDescription": "Reverse.Rebuilt.101 is a two-round challenge by SheBuilds Chennai where participants explore, analyse, and recreate real-world digital products through coding, technical writing, and creative content.The challenge culminates in an offline website recreation competition, encouraging innovation, problem-solving, and hands-on development with a unique twist.",
+    "eventDate": "2026-12-19",
+    "eventTime": "09:00 AM",
+    "eventEndTime": "02:00 PM",
+    "eventVenue": "EmpowerED Careers, Sai Pride, Guindy, Chennai",
+    "eventLink": "https://luma.com/amexk2q4?tk=ktc9H5/",
+    "location": "Ekkatuthangal, Chennai",
+    "communityName": "SheBuilds Chennai",
+    "communityLogo": "https://podu.pics/nn-IyxWRb8"
+  },
+  {
+    "eventName": "December ChennaiPy Meetup - December 26",
+    "eventDescription": "December ChennaiPy Meetup - December 26",
     "eventDate": "2026-12-26",
     "eventTime": "03:00 PM",
     "eventEndTime": "06:00 PM",
-    "eventVenue": "TBD",
+    "eventVenue": "Institute of Mathematical Sciences, Taramani",
     "eventLink": "https://www.meetup.com/chennaipy/events/317732650/",
     "location": "Chennai",
     "communityName": "ChennaiPy",
@@ -1344,16 +1368,17 @@
     "communityLogo": "https://res.cloudinary.com/winvz8rq/image/upload/f_auto,q_auto/1000128410"
   },
   {
-    "eventName": "Digital Dreamers Den (D3) Meetup #10",
-    "eventDescription": "Digital Dreamers Den (D3) is a vibrant tech community that brings together AI Full-Stack Developers to build the future. We host events, workshops, and networking opportunities that connect talented engineers with cutting-edge technology and industry leaders.",
-    "eventDate": "2026-11-28",
-    "eventTime": "09:00",
-    "eventEndDate": "2026-11-28",
-    "eventEndTime": "13:00",
-    "eventVenue": "YuniQ, 4th Floor, TICEL BIOPARK, 5, CSIR Rd, Phase II, Tharamani, Chennai, Tamil Nadu 600113",
-    "eventLink": "https://digitaldreamersden.in/meetup-10",
+    "eventName": "Vattam #1 - AI Builders Edition",
+    "eventDescription": "Introducing Vattam, a curated networking experience by Digital Dreamers Den (D3), created to bring together people who are passionate about software engineering and building with AI.",
+    "eventDate": "2026-12-26",
+    "eventTime": "15:00",
+    "eventEndDate": "2026-12-26",
+    "eventEndTime": "18:00",
+    "eventVenue": "TBD",
+    "eventLink": "https://digitaldreamersden.in/vattam-1",
     "location": "Chennai",
     "communityName": "Digital Dreamers Den (D3)",
-    "communityLogo": "https://podu.pics/K3Hbv3raG1"
+    "communityLogo": "https://podu.pics/K3Hbv3raG1",
+    "paid": true
   }
 ]

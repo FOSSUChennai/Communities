@@ -106,15 +106,15 @@ export async function sendBulkNotifications(
 export function isValidSubscription(subscription: unknown): subscription is PushSubscription {
   return Boolean(
     subscription &&
-      typeof subscription === 'object' &&
-      subscription !== null &&
-      'endpoint' in subscription &&
-      'keys' in subscription &&
-      typeof (subscription as PushSubscription).endpoint === 'string' &&
-      (subscription as PushSubscription).keys &&
-      typeof (subscription as PushSubscription).keys === 'object' &&
-      typeof (subscription as PushSubscription).keys.p256dh === 'string' &&
-      typeof (subscription as PushSubscription).keys.auth === 'string'
+    typeof subscription === 'object' &&
+    subscription !== null &&
+    'endpoint' in subscription &&
+    'keys' in subscription &&
+    typeof (subscription as PushSubscription).endpoint === 'string' &&
+    (subscription as PushSubscription).keys &&
+    typeof (subscription as PushSubscription).keys === 'object' &&
+    typeof (subscription as PushSubscription).keys.p256dh === 'string' &&
+    typeof (subscription as PushSubscription).keys.auth === 'string'
   );
 }
 

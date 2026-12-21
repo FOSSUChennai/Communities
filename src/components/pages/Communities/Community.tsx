@@ -69,18 +69,28 @@ const CommunityCard = ({
     setMousePosition(null);
   };
 
-  const socialLinks = {
-    linkedin: { Icon: LinkedinLogo, color: 'text-blue-700', title: 'LinkedIn', link: linkedin },
-    github: { Icon: GithubLogo, color: 'text-black', title: 'GitHub', link: github },
-    discord: { Icon: DiscordLogo, color: 'text-indigo-500', title: 'Discord', link: discord },
-    twitter: { Icon: XLogo, color: 'text-black', title: 'Twitter', link: twitter },
-    instagram: { Icon: InstagramLogo, color: 'text-pink-500', title: 'Instagram', link: instagram },
-    bluesky: { Icon: Butterfly, color: 'text-blue-400', title: 'Bluesky', link: bluesky },
-    mastodon: { Icon: MastodonLogo, color: 'text-purple-600', title: 'Mastodon', link: mastodon },
-    telegram: { Icon: TelegramLogo, color: 'text-blue-400', title: 'Telegram', link: telegram },
-    youtube: { Icon: YoutubeLogo, color: 'text-red-600', title: 'Youtube', link: youtube },
-    reddit: { Icon: RedditLogo, color: 'text-red-600', title: 'Reddit', link: reddit }
-  };
+  const socialLinks = [
+    { Icon: LinkedinLogo, color: 'hover:text-blue-700', title: 'LinkedIn', link: linkedin },
+    {
+      Icon: GithubLogo,
+      color: 'hover:text-black dark:hover:text-white',
+      title: 'GitHub',
+      link: github
+    },
+    { Icon: DiscordLogo, color: 'hover:text-indigo-500', title: 'Discord', link: discord },
+    {
+      Icon: XLogo,
+      color: 'hover:text-black dark:hover:text-white',
+      title: 'Twitter',
+      link: twitter
+    },
+    { Icon: InstagramLogo, color: 'hover:text-pink-500', title: 'Instagram', link: instagram },
+    { Icon: Butterfly, color: 'hover:text-blue-400', title: 'Bluesky', link: bluesky },
+    { Icon: MastodonLogo, color: 'hover:text-purple-600', title: 'Mastodon', link: mastodon },
+    { Icon: TelegramLogo, color: 'hover:text-blue-400', title: 'Telegram', link: telegram },
+    { Icon: YoutubeLogo, color: 'hover:text-red-600', title: 'Youtube', link: youtube },
+    { Icon: RedditLogo, color: 'hover:text-red-600', title: 'Reddit', link: reddit }
+  ].flatMap(({ link, ...rest }) => (link ? [{ ...rest, link }] : []));
 
   return (
     <article
@@ -99,7 +109,7 @@ const CommunityCard = ({
           WebkitMaskComposite: 'xor'
         }}
       />
-      <div className='relative h-full rounded-lg border-2 border-[rgb(229,231,235)] bg-white p-4 shadow-sm transition-shadow hover:border-[rgb(255,255,255,0.5)] hover:shadow-md'>
+      <div className='relative h-full rounded-lg border-2 border-[rgb(229,231,235)] bg-white p-4 shadow-sm transition-shadow hover:border-[rgb(255,255,255,0.5)] hover:shadow-md dark:border-[#2a2a2a] dark:bg-[#1a1a1a] dark:hover:border-[#3a3a3a]'>
         <div
           className='pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-300 group-hover:opacity-50'
           style={{
@@ -128,55 +138,30 @@ const CommunityCard = ({
             )}
             <div>
               <h3
-                className='line-clamp-2 break-words text-xl font-semibold text-gray-900'
+                className='line-clamp-2 break-words text-xl font-semibold text-gray-900 dark:text-white'
                 title={name}
               >
                 {name}
               </h3>
-              <span className={`rounded bg-green-100 px-2 py-0.5 text-xs text-green-800`}>
+              <span
+                className={`rounded bg-green-100 px-2 py-0.5 text-xs text-green-800 dark:bg-green-900/30 dark:text-green-400`}
+              >
                 {location}
               </span>
             </div>
           </a>
 
-          <p className='line-clamp-5 flex-1 text-justify text-gray-600'>{description}</p>
+          <p className='line-clamp-5 flex-1 text-justify text-gray-600 dark:text-gray-400'>
+            {description}
+          </p>
 
-          {/* This creates a line only if social links exist*/}
-          {(twitter ||
-            linkedin ||
-            github ||
-            discord ||
-            instagram ||
-            bluesky ||
-            mastodon ||
-            telegram ||
-            youtube) && <div className='mt-4 flex-shrink-0 border-t border-gray-100' />}
-
-          <div className='mt-4 flex flex-shrink-0 gap-3 opacity-100 transition-opacity'>
-            {Object.entries(socialLinks).map(([key, { Icon, color, title, link }]) => {
-              const socialProps = {
-                linkedin,
-                github,
-                discord,
-                twitter,
-                instagram,
-                bluesky,
-                mastodon,
-                telegram,
-                youtube,
-                reddit
-              } as Record<string, string | undefined>;
-              return socialProps[key] ? (
-                <HoverIcon
-                  key={key}
-                  Icon={Icon}
-                  link={link ?? ''}
-                  title={title}
-                  hoverColor={color}
-                />
-              ) : null;
-            })}
-          </div>
+          {socialLinks.length > 0 && (
+            <div className='mt-4 flex flex-shrink-0 gap-3 border-t border-gray-100 pt-4 dark:border-[#2a2a2a]'>
+              {socialLinks.map(({ Icon, color, title, link }) => (
+                <HoverIcon key={title} Icon={Icon} link={link} title={title} hoverColor={color} />
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </article>
@@ -193,16 +178,18 @@ const Community = () => {
   );
 
   return (
-    <main className='mx-[2%] my-16 flex items-center rounded-xl bg-white p-3 shadow-2xl shadow-black/25 sm:mx-[10%] sm:p-6'>
+    <main className='mx-[2%] my-16 flex items-center rounded-xl bg-white p-3 shadow-2xl shadow-black/25 dark:bg-[#1a1a1a] dark:shadow-black/50 sm:mx-[10%] sm:p-6'>
       <section className='relative flex w-full flex-col py-2'>
         <div className='mb-8'>
-          <h2 className='mb-4 text-3xl font-bold text-gray-900'>Tech Communities in Tamil Nadu</h2>
+          <h2 className='mb-4 text-3xl font-bold text-gray-900 dark:text-white'>
+            Tech Communities in Tamil Nadu
+          </h2>
           <div className='relative'>
             <MagnifyingGlass className='absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-400' />
             <input
               type='text'
               placeholder='Search communities by name or location...'
-              className='w-full rounded-lg border border-gray-200 py-2 pl-10 pr-4 focus:border-green-500 focus:outline-none'
+              className='w-full rounded-lg border border-gray-200 py-2 pl-10 pr-4 focus:border-green-500 focus:outline-none dark:border-[#2a2a2a] dark:bg-[#0f0f0f] dark:text-white dark:placeholder-gray-500 dark:focus:border-green-500'
               aria-label='Search communities'
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}

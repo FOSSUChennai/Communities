@@ -7,7 +7,7 @@ const CallToAction = () => {
   const router = useRouter();
   return (
     <div className='mx-4 py-12 md:mx-8 lg:mx-16'>
-      <div className='relative rounded-lg bg-[#4CAF50] p-10 shadow-lg md:w-[93%] lg:w-full'>
+      <div className='relative rounded-lg bg-[#4CAF50] p-10 shadow-lg dark:shadow-green-900/20 md:w-[93%] lg:w-full'>
         <div className='absolute bottom-0 right-0 hidden translate-x-[72px] md:block'>
           <Image
             src='/rockethalf.png'
